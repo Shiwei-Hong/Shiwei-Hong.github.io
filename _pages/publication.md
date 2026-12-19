@@ -2,7 +2,7 @@
 layout: page
 title: publications
 permalink: /publications/
-description: Publications in natural language processing, human–computer interaction, and social computing.
+description: Publications in human–computer interaction, natural language processing, and social computing.
 nav: true
 nav_order: 3
 ---
@@ -12,3 +12,7 @@ nav_order: 3
 {% bibliography %}
 
 </div>
+
+<style>
+  .publications [id] { scroll-margin-top: 5rem; }
+</style>

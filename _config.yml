@@ -9,11 +9,11 @@ last_name: Hong
 contact_note: >
   Email: shong46@gmu.edu
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Shiwei Hong is a PhD student at George Mason University studying human-AI interaction,
-  social computing, pragmatic language understanding, and online communities.
+  Shiwei Hong is a Computer Science PhD student at George Mason University studying
+  the social and cultural contexts of human-AI interaction and language understanding.
 footer_text: >
   Built with the <a href="https://github.com/alshedivat/al-folio" target="_blank">al-folio</a> academic website template.
-keywords: Shiwei Hong, human-AI interaction, social computing, natural language processing, George Mason University
+keywords: Shiwei Hong, Sewell Hong, human-computer interaction, natural language processing, social computing, George Mason University
 lang: en
 icon: SH
 
