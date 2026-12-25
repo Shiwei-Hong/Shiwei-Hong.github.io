@@ -2,7 +2,6 @@
 layout: page
 title: research
 permalink: /research/
-description: How does AI interpret and participate in social life?
 nav: true
 nav_order: 2
 ---
