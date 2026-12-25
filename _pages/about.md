@@ -39,11 +39,11 @@ I am **Shiwei Hong (Sewell Hong)**, a PhD student in Computer Science at [George
   </li>
   <li>
     <time datetime="2026-10">Oct 2026</time>
-    <span><a href="https://aclanthology.org/2026.emnlp-main.846/">You Really Didn’t Get That? Benchmarking Social Pragmatic Inference for Indirect and Playful Chinese Online Comments</a> was selected for an <strong>oral presentation at EMNLP 2026</strong> in Budapest, Hungary.</span>
+    <span>Our paper <a href="https://aclanthology.org/2026.emnlp-main.846/">You Really Didn’t Get That? Benchmarking Social Pragmatic Inference for Indirect and Playful Chinese Online Comments</a> was selected for an <strong>oral presentation at EMNLP 2026</strong> in Budapest, Hungary.</span>
   </li>
   <li>
     <time datetime="2026-07">Jul 2026</time>
-    <span><a href="https://aclanthology.org/2026.findings-acl.145/">Multi-Agent Comedy Club: Investigating Community Discussion Effects on LLM Humor Generation</a> was published in <strong>Findings of ACL 2026</strong>.</span>
+    <span>Our paper <a href="https://aclanthology.org/2026.findings-acl.145/">Multi-Agent Comedy Club: Investigating Community Discussion Effects on LLM Humor Generation</a> was published in <strong>Findings of ACL 2026</strong>.</span>
   </li>
   <li>
     <time datetime="2026-06-08">Jun 2026</time>
