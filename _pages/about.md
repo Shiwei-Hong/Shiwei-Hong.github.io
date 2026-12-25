@@ -31,7 +31,7 @@ I am **Shiwei Hong (Sewell Hong)**, a PhD student in Computer Science at [George
 <ul class="news-list" role="list">
   <li>
     <time datetime="2026-12">Dec 2026</time>
-    <span>Our paper <a href="{{ '/research/' | relative_url }}#companions">Living with Domestic Volumetric AI Companions: Feature and Role Expectations in Early-Adopter Communities</a> was accepted to <strong>ACM CHI 2027</strong> in Pittsburgh, PA.</span>
+    <span>Our paper <a href="{{ '/research/' | relative_url }}#companions">Living with Domestic Volumetric AI Companions: Feature and Role Expectations in Early-Adopter Communities</a> was accepted to <strong>ACM CHI 2027</strong> in Pittsburgh, PA. <a href="https://arxiv.org/abs/2612.39895">[arXiv]</a></span>
   </li>
   <li>
     <time datetime="2026-11-06">Nov 2026</time>
