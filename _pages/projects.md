@@ -39,7 +39,6 @@ nav_order: 2
       <p>A model can recognize that a reply is playful and still misunderstand the speaker’s intent. We tested this by pairing Chinese social media comments with the conversations that led up to them. Across 4,735 questions, eight language models averaged 68.7% accuracy. Human readers scored 90.8%.</p>
       <div class="paper-card__links">
         <a href="https://aclanthology.org/2026.emnlp-main.846/">You Really Didn’t Get That? ↗</a>
-        <a href="https://arxiv.org/abs/2609.04384">arXiv ↗</a>
       </div>
     </div>
   </article>
