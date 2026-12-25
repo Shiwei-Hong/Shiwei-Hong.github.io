@@ -2,7 +2,6 @@
 layout: about
 title: about
 permalink: /
-subtitle: PhD Student · HCI · NLP · Social Computing
 
 profile:
   align: right
