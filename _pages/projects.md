@@ -19,6 +19,7 @@ nav_order: 2
       <p>We analyzed suggestions from two Discord communities for AI companions that appear as 3D characters. Members imagined companions that could quietly share a room and remember their time together. They also wanted to decide what a companion could reveal about their relationship when others were present.</p>
       <div class="paper-card__links">
         <a href="{{ '/publications/' | relative_url }}#hong-etal-2027-companions">Living with Domestic Volumetric AI Companions &rarr;</a>
+        <a href="https://arxiv.org/abs/2612.39895">arXiv</a>
       </div>
     </div>
   </article>
